@@ -21,3 +21,5 @@ g++ main.cpp -o student_system
 1. Initializes three students (`batch[0]`, `batch[1]`, `batch[2]`). Invalid initial marks (like `-10`) are rejected and remain `0`.
 2. Re-evaluates marks using `setMarks()` (for example, `batch[1].setMarks(42)` updates Riya's marks to `42`).
 3. Prints each student's details and whether they **Pass** or **Fail** (`marks >= 40`).
+
+-Jithu Jomon
