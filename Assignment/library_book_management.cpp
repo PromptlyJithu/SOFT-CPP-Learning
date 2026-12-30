@@ -142,4 +142,5 @@ int main()
     LibraryBook book4(book[0]);
     book4.displayvalue();
     cout << "Total book records after copy: " << LibraryBook::getTotalBookRecords() << endl;
+    return 0;
 }
